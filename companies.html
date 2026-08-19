@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Companies — PT3 Holdings</title>
+  <meta name="description" content="Explore the five world-class subsidiaries of PT3 Holdings — spanning real estate, immigration, finance, beauty, and premium beverages.">
+  <meta property="og:title" content="Our Companies — PT3 Holdings">
+  <meta property="og:description" content="Five distinct companies. One unified holding group.">
+  <meta property="og:image" content="logo/pt3_holdings_logo_noBG.png">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="companies.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+
+  <style>
+    /* Subsidiary visual backgrounds */
+    .visual--titan {
+      background-image: url('logo/Titan_Developments.png');
+      background-size: 70% auto;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: var(--color-navy);
+    }
+    .visual--visa {
+      background-image: url('logo/Visa.png');
+      background-size: 70% auto;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: var(--color-navy);
+    }
+    .visual--capital {
+      background-image: url('logo/Capital.png');
+      background-size: 70% auto;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: var(--color-navy);
+    }
+    .visual--lumera {
+      background-image: url('logo/Lumera.png');
+      background-size: 70% auto;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: var(--color-navy);
+    }
+    .visual--royal {
+      background-image: url('logo/Royal.png');
+      background-size: 70% auto;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: var(--color-navy);
+    }
+
+    /* Keep accent number above background */
+    .company-accent-number,
+    .visual-icon {
+      z-index: 1;
+    }
+
+    .visual-icon {
+      position: absolute;
+      bottom: 24px;
+      right: 24px;
+      width: 80px;
+      height: 80px;
+      opacity: 0.35;
+    }
+    .visual-icon svg {
+      width: 100%;
+      height: 100%;
+      stroke: var(--color-gold);
+      stroke-width: 0.8;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Royal product table */
+    .products-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: var(--space-6);
+    }
+    .products-table th {
+      font-family: var(--font-heading);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      border-bottom: 1px solid var(--color-gold-dim);
+      padding: var(--space-2) var(--space-3);
+      text-align: left;
+    }
+    .products-table td {
+      font-size: var(--text-sm);
+      color: var(--color-gray-400);
+      border-bottom: 1px solid rgba(201,168,76,0.08);
+      padding: var(--space-3);
+      line-height: 1.5;
+    }
+    .products-table tr:last-child td {
+      border-bottom: none;
+    }
+    .products-table tr:hover td {
+      color: var(--color-off-white);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="site-nav" id="siteNav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="PT3 Holdings — Home">
+        <img src="logo/pt3_holdings_logo_noBG.png" alt="PT3 Holdings" width="185" height="64" loading="eager">
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="companies.html" class="nav-link active">Our Companies</a></li>
+        <li><a href="investment.html" class="nav-link">Investment</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-outline-gold nav-cta">Partner With Us</a>
+      <button class="nav-hamburger" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <ul class="nav-overlay-links" role="list">
+      <li><a href="index.html" class="nav-overlay-link">Home</a></li>
+      <li><a href="about.html" class="nav-overlay-link">About</a></li>
+      <li><a href="companies.html" class="nav-overlay-link">Our Companies</a></li>
+      <li><a href="investment.html" class="nav-overlay-link">Investment</a></li>
+      <li><a href="contact.html" class="nav-overlay-link">Contact</a></li>
+    </ul>
+    <div class="nav-overlay-footer">
+      <a href="contact.html" class="btn btn-gold">Partner With Us</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ── Page Hero ── -->
+    <header class="page-hero" role="banner">
+      <div class="container">
+        <div class="page-hero__content">
+          <p class="page-hero__breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Our Companies</p>
+          <h1>Our Companies</h1>
+          <p class="page-hero__sub">PT3 Holdings operates five distinct subsidiaries, each a leader in its field — unified by the PT3 standard of excellence and long-term vision.</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- ══════════════════════════════════
+         01 — PT3 TITAN DEVELOPMENTS
+    ══════════════════════════════════ -->
+    <section id="titan" class="company-section">
+      <div class="container">
+        <div class="company-layout">
+
+          <div class="company-visual reveal-left">
+            <div class="company-visual-inner visual--titan">
+              <div class="company-accent-number" aria-hidden="true">01</div>
+            </div>
+          </div>
+
+          <div class="company-content reveal-right">
+            <span class="company-sector-tag">Real Estate &amp; Construction</span>
+            <h2>PT3 Titan Developments</h2>
+            <p>PT3 Titan Developments is the real estate and construction arm of PT3 Holdings, delivering premium property development projects across residential, commercial, and mixed-use sectors. With a portfolio of landmark developments, PT3 Titan combines architectural vision with rigorous project management to produce assets of enduring value.</p>
+            <p>Through strategic land acquisition, phased development, and disciplined capital management, PT3 Titan creates real estate assets that appreciate over time and deliver above-market returns for investors and stakeholders.</p>
+
+            <div class="services-list">
+              <span class="service-tag">Real Estate Development</span>
+              <span class="service-tag">Construction Projects</span>
+              <span class="service-tag">Property Investment</span>
+              <span class="service-tag">Project Management</span>
+              <span class="service-tag">Real Estate Assets</span>
+            </div>
+
+            <div class="company-actions">
+              <a href="https://pt3titan.com" class="btn btn-gold shimmer-on-hover" target="_blank" rel="noopener noreferrer">Visit PT3 Titan</a>
+              <a href="https://pt3titan.com" class="domain-link" target="_blank" rel="noopener noreferrer">
+                pt3titan.com
+                <svg viewBox="0 0 12 12"><path d="M5 2H2v8h8V7M7 2h3v3M10 2L6 6" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         02 — PT3 VISA GLOBAL
+    ══════════════════════════════════ -->
+    <section id="visa" class="company-section section--mid">
+      <div class="container">
+        <div class="company-layout company-layout--reverse">
+
+          <div class="company-visual reveal-right">
+            <div class="company-visual-inner visual--visa">
+              <div class="company-accent-number" aria-hidden="true">02</div>
+            </div>
+          </div>
+
+          <div class="company-content reveal-left">
+            <span class="company-sector-tag">Immigration &amp; Visa Services</span>
+            <h2>PT3 Visa Global</h2>
+            <p>PT3 Visa Global provides comprehensive immigration consulting and international legal services for individuals, families, and corporations navigating complex cross-border mobility requirements. Our expert consultants combine deep knowledge of international immigration law with personalised guidance to secure optimal outcomes for each client.</p>
+            <p>From single-entry visa applications to full residency programmes and corporate relocation packages, PT3 Visa Global handles every aspect of global mobility with precision and discretion.</p>
+
+            <div class="services-list">
+              <span class="service-tag">Immigration Services</span>
+              <span class="service-tag">International Legal Services</span>
+              <span class="service-tag">Visa Consulting</span>
+              <span class="service-tag">Residency Solutions</span>
+              <span class="service-tag">Global Mobility Services</span>
+            </div>
+
+            <div class="company-actions">
+              <a href="contact.html?type=general" class="btn btn-gold shimmer-on-hover">Make an Enquiry</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         03 — PT3 CAPITAL
+    ══════════════════════════════════ -->
+    <section id="capital" class="company-section">
+      <div class="container">
+        <div class="company-layout">
+
+          <div class="company-visual reveal-left">
+            <div class="company-visual-inner visual--capital">
+              <div class="company-accent-number" aria-hidden="true">03</div>
+            </div>
+          </div>
+
+          <div class="company-content reveal-right">
+            <span class="company-sector-tag">Investment Management &amp; Finance</span>
+            <h2>PT3 Capital</h2>
+            <p>PT3 Capital is the investment management and financial advisory subsidiary of PT3 Holdings. It serves high-net-worth individuals, family offices, and institutional clients seeking sophisticated capital management solutions, strategic corporate finance support, and access to curated private investment opportunities.</p>
+            <p>PT3 Capital's expertise spans portfolio construction, corporate transactions, and financial restructuring — underpinned by a rigorous, evidence-based investment philosophy and a commitment to long-term wealth preservation.</p>
+
+            <div class="services-list">
+              <span class="service-tag">Investment Management</span>
+              <span class="service-tag">Corporate Finance</span>
+              <span class="service-tag">Business Development</span>
+              <span class="service-tag">Private Investment</span>
+              <span class="service-tag">Financial Advisory</span>
+            </div>
+
+            <div class="company-actions">
+              <a href="https://pt3capital.com" class="btn btn-gold shimmer-on-hover" target="_blank" rel="noopener noreferrer">Visit PT3 Capital</a>
+              <a href="https://pt3capital.com" class="domain-link" target="_blank" rel="noopener noreferrer">
+                pt3capital.com
+                <svg viewBox="0 0 12 12"><path d="M5 2H2v8h8V7M7 2h3v3M10 2L6 6" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         04 — PT3 LUMERA
+    ══════════════════════════════════ -->
+    <section id="lumera" class="company-section section--mid">
+      <div class="container">
+        <div class="company-layout company-layout--reverse">
+
+          <div class="company-visual reveal-right">
+            <div class="company-visual-inner visual--lumera">
+              <div class="company-accent-number" aria-hidden="true">04</div>
+            </div>
+          </div>
+
+          <div class="company-content reveal-left">
+            <span class="company-sector-tag">Luxury Beauty &amp; Wellness</span>
+            <h2>PT3 Lumera</h2>
+            <p>PT3 Lumera is the luxury beauty and wellness division of PT3 Holdings, offering a curated range of ultra-premium services designed for the most discerning clientele. PT3 Lumera occupies the pinnacle of the beauty industry — where advanced skincare science meets bespoke luxury service and VIP client care.</p>
+            <p>From exclusive facial treatments and advanced dermatological therapies to full wellness programmes and beauty consultation packages, PT3 Lumera delivers experiences that are as transformative as they are indulgent.</p>
+
+            <div class="services-list">
+              <span class="service-tag">Luxury Beauty Services</span>
+              <span class="service-tag">Wellness Programmes</span>
+              <span class="service-tag">Advanced Skincare</span>
+              <span class="service-tag">VIP Beauty Treatments</span>
+            </div>
+
+            <div class="company-actions">
+              <a href="https://pt3lumera.com" class="btn btn-gold shimmer-on-hover" target="_blank" rel="noopener noreferrer">Visit PT3 Lumera</a>
+              <a href="https://pt3lumera.com" class="domain-link" target="_blank" rel="noopener noreferrer">
+                pt3lumera.com
+                <svg viewBox="0 0 12 12"><path d="M5 2H2v8h8V7M7 2h3v3M10 2L6 6" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         05 — PT3 ROYAL
+    ══════════════════════════════════ -->
+    <section id="royal" class="company-section">
+      <div class="container">
+        <div class="company-layout">
+
+          <div class="company-visual reveal-left">
+            <div class="company-visual-inner visual--royal">
+              <div class="company-accent-number" aria-hidden="true">05</div>
+            </div>
+          </div>
+
+          <div class="company-content reveal-right">
+            <span class="company-sector-tag">Premium Beverages</span>
+            <h2>PT3 Royal</h2>
+            <p>PT3 Royal is the premium beverages division of PT3 Holdings, dedicated to the production and distribution of exceptional wines, beers, and spirits. Every PT3 Royal product is crafted with meticulous attention to quality — from vineyard to bottle, from malt to glass — for a clientele that demands nothing but the finest.</p>
+            <p>The PT3 Royal portfolio represents a curated selection of premium alcoholic beverages spanning red, white and rosé wines, craft beer, and a high-strength distilled spirit — each reflecting the brand's commitment to extraordinary taste experiences.</p>
+
+            <div class="services-list">
+              <span class="service-tag">Fine Wine Production</span>
+              <span class="service-tag">Craft Beer</span>
+              <span class="service-tag">Premium Spirits</span>
+              <span class="service-tag">Beverage Distribution</span>
+            </div>
+
+            <!-- Product portfolio table -->
+            <table class="products-table" aria-label="PT3 Royal product portfolio">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Size</th>
+                  <th>ABV</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Shiraz Red Wine</td>
+                  <td>750 ml</td>
+                  <td>13.5%</td>
+                </tr>
+                <tr>
+                  <td>Shiraz White Wine</td>
+                  <td>750 ml</td>
+                  <td>13.5%</td>
+                </tr>
+                <tr>
+                  <td>Shiraz Rosé Wine</td>
+                  <td>750 ml</td>
+                  <td>12.5%</td>
+                </tr>
+                <tr>
+                  <td>Shams Beer</td>
+                  <td>330 ml</td>
+                  <td>5.0%</td>
+                </tr>
+                <tr>
+                  <td>Premium Distilled Spirit</td>
+                  <td>750 ml</td>
+                  <td>55.0%</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="company-actions" style="margin-top: var(--space-8);">
+              <a href="https://pt3royal.com" class="btn btn-gold shimmer-on-hover" target="_blank" rel="noopener noreferrer">Visit PT3 Royal</a>
+              <a href="https://pt3royal.com" class="domain-link" target="_blank" rel="noopener noreferrer">
+                pt3royal.com
+                <svg viewBox="0 0 12 12"><path d="M5 2H2v8h8V7M7 2h3v3M10 2L6 6" stroke-linecap="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA Band ── -->
+    <div class="cta-band">
+      <div class="cta-band-inner reveal">
+        <span class="eyebrow">Get Involved</span>
+        <h2>Interested in Partnering with a PT3 Company?</h2>
+        <p>Whether your interest lies in investment, distribution, collaboration, or a corporate partnership, we'd welcome the conversation.</p>
+        <a href="contact.html" class="btn btn-gold btn--lg shimmer-on-hover">Contact PT3 Holdings</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <img src="logo/pt3_holdings_logo_noBG.png" alt="PT3 Holdings" width="160" height="58" loading="lazy">
+          </a>
+          <p class="footer-tagline">Building Value. Creating Legacy.</p>
+          <p class="footer-desc">A diversified holding company managing world-class subsidiaries across five high-growth industries.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About PT3 Holdings</a></li>
+            <li><a href="companies.html" class="footer-link">Our Companies</a></li>
+            <li><a href="investment.html" class="footer-link">Investment</a></li>
+            <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Companies</h4>
+          <ul class="footer-links">
+            <li><a href="#titan" class="footer-link">PT3 Titan Developments</a></li>
+            <li><a href="#visa" class="footer-link">PT3 Visa Global</a></li>
+            <li><a href="#capital" class="footer-link">PT3 Capital</a></li>
+            <li><a href="#lumera" class="footer-link">PT3 Lumera</a></li>
+            <li><a href="#royal" class="footer-link">PT3 Royal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p class="footer-contact-item"><a href="mailto:enquiries@pt3holdings.com">enquiries@pt3holdings.com</a></p>
+          <p class="footer-contact-item">International Headquarters</p>
+          <p class="footer-contact-item" style="margin-top: var(--space-6);">
+            <a href="contact.html" class="btn btn-outline-gold" style="font-size: 0.65rem; padding: 0.5rem 1rem;">Get In Touch</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2025 PT3 Holdings. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js" defer></script>
+</body>
+</html>

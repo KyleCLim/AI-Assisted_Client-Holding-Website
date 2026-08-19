@@ -1,0 +1,473 @@
+/* ══════════════════════════════════════════════════════════
+   PT3 HOLDINGS — Squarespace 7.1 Custom CSS
+   Paste this entire file into:
+   Design → Custom CSS (in the Squarespace editor)
+   ══════════════════════════════════════════════════════════ */
+
+/* ── Import display font (Cormorant Garamond) ── */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;600;700&family=Inter:wght@300;400&display=swap');
+
+/* ────────────────────────────────────────
+   1. GLOBAL / BASE OVERRIDES
+──────────────────────────────────────── */
+
+:root {
+  --pt3-navy:      #0A1628;
+  --pt3-navy-mid:  #0F1F3D;
+  --pt3-navy-deep: #0A0F1E;
+  --pt3-gold:      #C9A84C;
+  --pt3-gold-dim:  #8B6E2A;
+  --pt3-gold-lt:   #E2C470;
+  --pt3-off-white: #F5F3EE;
+  --pt3-gray:      #9A968E;
+}
+
+body {
+  background-color: var(--pt3-navy) !important;
+  color: var(--pt3-off-white) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 300 !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ────────────────────────────────────────
+   2. HEADER / NAVIGATION
+──────────────────────────────────────── */
+
+#header {
+  background-color: transparent !important;
+  border-bottom: none !important;
+  transition: background-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.header--top-scoped.header--overlay-background #header {
+  background-color: rgba(10, 22, 40, 0.97) !important;
+  box-shadow: 0 2px 24px rgba(0,0,0,0.65) !important;
+}
+
+/* Logo sizing */
+.header__branding img {
+  max-height: 44px !important;
+  width: auto !important;
+}
+
+/* Nav links */
+.header__nav-list a {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: var(--pt3-off-white) !important;
+  transition: color 0.2s ease !important;
+}
+
+.header__nav-list a:hover,
+.header__nav-list a:focus {
+  color: var(--pt3-gold) !important;
+  text-decoration: none !important;
+}
+
+.header__nav-list .active > a,
+.header__nav-list a[aria-current="page"] {
+  color: var(--pt3-gold) !important;
+}
+
+/* Hamburger icon color */
+.header__burger-bar {
+  background-color: var(--pt3-gold) !important;
+}
+
+/* Mobile overlay */
+.header-mobile-nav {
+  background-color: var(--pt3-navy-deep) !important;
+}
+
+.header-mobile-nav .mobile-nav-list a {
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: 2.5rem !important;
+  font-weight: 300 !important;
+  color: var(--pt3-off-white) !important;
+}
+
+.header-mobile-nav .mobile-nav-list a:hover {
+  color: var(--pt3-gold) !important;
+}
+
+/* ────────────────────────────────────────
+   3. SECTIONS / PAGE BACKGROUNDS
+──────────────────────────────────────── */
+
+.page-section {
+  background-color: var(--pt3-navy) !important;
+}
+
+/* Alternate section (use Squarespace "Background Color" → second dark) */
+.page-section--has-background {
+  background-color: var(--pt3-navy-mid) !important;
+}
+
+/* Full-width section with dark BG */
+.page-section--dark-bg {
+  background-color: var(--pt3-navy-deep) !important;
+}
+
+/* Remove default section padding for full-bleed */
+.page-section--full-bleed .sqs-block-content {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* ────────────────────────────────────────
+   4. TYPOGRAPHY OVERRIDES
+──────────────────────────────────────── */
+
+h1 {
+  font-family: 'Cormorant Garamond', serif !important;
+  font-weight: 300 !important;
+  color: #FFFFFF !important;
+  letter-spacing: 0.03em !important;
+}
+
+h2 {
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600 !important;
+  color: #FFFFFF !important;
+  letter-spacing: 0.01em !important;
+}
+
+h3 {
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600 !important;
+  color: #FFFFFF !important;
+}
+
+h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif !important;
+  color: #FFFFFF !important;
+}
+
+p, li, td, th {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 300 !important;
+  color: var(--pt3-gray) !important;
+  line-height: 1.85 !important;
+}
+
+/* Gold heading eyebrow — add class "gold-eyebrow" via Code Block */
+.gold-eyebrow {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.25em !important;
+  text-transform: uppercase !important;
+  color: var(--pt3-gold) !important;
+}
+
+/* ────────────────────────────────────────
+   5. BUTTONS
+──────────────────────────────────────── */
+
+/* Primary (Gold filled) */
+.sqs-block-button-element--primary,
+.sqs-block-button .sqs-editable-button {
+  background: linear-gradient(135deg, #8B6E2A 0%, #C9A84C 40%, #E2C470 60%, #C9A84C 100%) !important;
+  color: #0A0F1E !important;
+  border: none !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  border-radius: 2px !important;
+  padding: 1rem 2rem !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease !important;
+}
+
+.sqs-block-button-element--primary:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 24px rgba(201,168,76,0.35) !important;
+  filter: brightness(1.08) !important;
+}
+
+/* Secondary (Gold outline) */
+.sqs-block-button-element--secondary {
+  background: transparent !important;
+  color: var(--pt3-gold) !important;
+  border: 1px solid var(--pt3-gold) !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  border-radius: 2px !important;
+  padding: 1rem 2rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.sqs-block-button-element--secondary:hover {
+  background: linear-gradient(135deg, #8B6E2A 0%, #C9A84C 40%, #E2C470 60%, #C9A84C 100%) !important;
+  color: #0A0F1E !important;
+  transform: translateY(-2px) !important;
+}
+
+/* ────────────────────────────────────────
+   6. LINKS
+──────────────────────────────────────── */
+
+a {
+  color: var(--pt3-gold) !important;
+  transition: color 0.2s ease !important;
+}
+
+a:hover {
+  color: var(--pt3-gold-lt) !important;
+}
+
+/* ────────────────────────────────────────
+   7. BANNER / HERO SECTIONS
+──────────────────────────────────────── */
+
+.sqs-slide-layer-content {
+  background: linear-gradient(to bottom, rgba(10,22,40,0.25) 0%, rgba(10,22,40,0.88) 100%) !important;
+}
+
+/* Banner text styles */
+.banner-thumbnail-wrapper h1 {
+  font-family: 'Cormorant Garamond', serif !important;
+  font-weight: 300 !important;
+  color: #FFFFFF !important;
+}
+
+/* ────────────────────────────────────────
+   8. CARDS / SUMMARY BLOCKS
+──────────────────────────────────────── */
+
+.summary-item {
+  background: linear-gradient(180deg, #0F1F3D 0%, #0A1628 100%) !important;
+  border: 1px solid rgba(201,168,76,0.18) !important;
+  border-radius: 4px !important;
+  overflow: hidden !important;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.2s ease !important;
+}
+
+.summary-item:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 8px 48px rgba(201,168,76,0.22) !important;
+  border-color: var(--pt3-gold) !important;
+}
+
+.summary-item-title {
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600 !important;
+  color: #FFFFFF !important;
+}
+
+.summary-item-body p {
+  color: var(--pt3-gray) !important;
+}
+
+/* ────────────────────────────────────────
+   9. FORMS
+──────────────────────────────────────── */
+
+.field-element input,
+.field-element textarea,
+.field-element select {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid var(--pt3-gold-dim) !important;
+  border-radius: 0 !important;
+  color: var(--pt3-off-white) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 300 !important;
+  padding: 0.75rem 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  transition: border-color 0.2s ease !important;
+}
+
+.field-element input:focus,
+.field-element textarea:focus,
+.field-element select:focus {
+  border-bottom-color: var(--pt3-gold) !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.field-element label {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: var(--pt3-gold-dim) !important;
+}
+
+.form-submission-text {
+  color: var(--pt3-gold) !important;
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+/* ────────────────────────────────────────
+   10. FOOTER
+──────────────────────────────────────── */
+
+#footer {
+  background-color: var(--pt3-navy-deep) !important;
+  border-top: 1px solid rgba(201,168,76,0.12) !important;
+}
+
+#footer p,
+#footer a {
+  color: var(--pt3-gray) !important;
+  font-size: 0.875rem !important;
+}
+
+#footer a:hover {
+  color: var(--pt3-gold) !important;
+}
+
+#footer h4,
+#footer .footer-title {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.7rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: var(--pt3-off-white) !important;
+}
+
+/* ────────────────────────────────────────
+   11. HORIZONTAL RULE / DIVIDERS
+──────────────────────────────────────── */
+
+hr,
+.sqs-block-line .line {
+  border-color: rgba(201,168,76,0.2) !important;
+}
+
+/* Gold accent divider — add to Code Block as <div class="pt3-divider"></div> */
+.pt3-divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(135deg, #8B6E2A 0%, #C9A84C 40%, #E2C470 60%, #C9A84C 100%);
+  margin: 2rem auto;
+}
+
+/* ────────────────────────────────────────
+   12. IMAGES
+──────────────────────────────────────── */
+
+/* Subtle gold border on all images */
+.sqs-block-image img {
+  border: 1px solid rgba(201,168,76,0.15) !important;
+}
+
+/* Dark overlay on banner images */
+.sqs-block-image--overlay::after {
+  background: linear-gradient(to bottom, rgba(10,22,40,0.3) 0%, rgba(10,22,40,0.8) 100%) !important;
+}
+
+/* ────────────────────────────────────────
+   13. PAGE-SPECIFIC OVERRIDES
+──────────────────────────────────────── */
+
+/* Remove Squarespace default white page background */
+.sqs-layout,
+.sqs-col-12,
+.row.sqs-row {
+  background: transparent !important;
+}
+
+/* Ensure full-width sections bleed edge-to-edge */
+.full-bleed-section .sqs-row {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* ────────────────────────────────────────
+   14. ANIMATIONS
+──────────────────────────────────────── */
+
+/* Disable Squarespace's own animations (they conflict with custom CSS) */
+.sqs-animation-controls {
+  display: none !important;
+}
+
+/* Custom reveal utility for Code Block injected content */
+.pt3-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.pt3-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ────────────────────────────────────────
+   15. UTILITY CLASSES (for Code Blocks)
+──────────────────────────────────────── */
+
+.pt3-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--pt3-gold);
+  margin-bottom: 1.5rem;
+}
+
+.pt3-eyebrow::before,
+.pt3-eyebrow::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 1px;
+  background: var(--pt3-gold-dim);
+  flex-shrink: 0;
+}
+
+.pt3-text-display {
+  font-family: 'Cormorant Garamond', serif !important;
+  font-weight: 300 !important;
+  letter-spacing: 0.03em !important;
+}
+
+.pt3-text-gold {
+  color: var(--pt3-gold) !important;
+}
+
+.pt3-border-top-gold {
+  border-top: 2px solid var(--pt3-gold-dim) !important;
+  padding-top: 2rem !important;
+}
+
+.pt3-stat-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem;
+  font-weight: 300;
+  color: var(--pt3-gold);
+  line-height: 1;
+  display: block;
+}
+
+.pt3-service-tag {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--pt3-gray);
+  border: 1px solid rgba(201,168,76,0.2);
+  padding: 0.25rem 0.75rem;
+  border-radius: 2px;
+  margin: 0.25rem;
+}

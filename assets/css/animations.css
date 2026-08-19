@@ -1,0 +1,137 @@
+/* ── Reveal base states ── */
+.reveal,
+.reveal-left,
+.reveal-right,
+.reveal-scale {
+  opacity: 0;
+  transition:
+    opacity var(--duration-slow) var(--ease-smooth),
+    transform var(--duration-slow) var(--ease-smooth);
+}
+
+.reveal {
+  transform: translateY(28px);
+}
+
+.reveal-left {
+  transform: translateX(-32px);
+}
+
+.reveal-right {
+  transform: translateX(32px);
+}
+
+.reveal-scale {
+  transform: scale(0.96);
+}
+
+/* ── Visible state ── */
+.reveal.is-visible,
+.reveal-left.is-visible,
+.reveal-right.is-visible,
+.reveal-scale.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── Reduced motion: instant transitions ── */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-left,
+  .reveal-right,
+  .reveal-scale {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ── Hero entrance animation ── */
+.hero-animate {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroEnter 0.9s var(--ease-smooth) forwards;
+}
+
+.hero-animate--delay-1 { animation-delay: 0.15s; }
+.hero-animate--delay-2 { animation-delay: 0.3s; }
+.hero-animate--delay-3 { animation-delay: 0.45s; }
+.hero-animate--delay-4 { animation-delay: 0.6s; }
+
+@keyframes heroEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-animate {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
+
+/* ── Gold shimmer on hover ── */
+.shimmer-on-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-on-hover::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(255,255,255,0.06) 50%,
+    transparent 100%
+  );
+  transform: skewX(-15deg);
+  transition: left 0.5s var(--ease-smooth);
+  pointer-events: none;
+}
+
+.shimmer-on-hover:hover::after {
+  left: 150%;
+}
+
+/* ── Number counter (JS-controlled) ── */
+.count-up {
+  display: inline-block;
+}
+
+/* ── Gold line draw animation ── */
+.line-draw {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  transition: stroke-dashoffset 1s var(--ease-smooth);
+}
+
+.line-draw.is-visible {
+  stroke-dashoffset: 0;
+}
+
+/* ── Page transition ── */
+.page-transition-out {
+  animation: pageOut 0.3s var(--ease-smooth) forwards;
+}
+
+@keyframes pageOut {
+  to { opacity: 0; transform: translateY(-8px); }
+}
+
+/* ── Pulse (for dots / CTAs) ── */
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.4); }
+  50%       { box-shadow: 0 0 0 8px rgba(201,168,76,0); }
+}
+
+.pulse {
+  animation: pulse-gold 2.5s ease infinite;
+}

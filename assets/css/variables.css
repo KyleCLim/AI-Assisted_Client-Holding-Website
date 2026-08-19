@@ -1,0 +1,85 @@
+:root {
+  /* ── Brand Colors ── */
+  --color-navy:          #0A1628;
+  --color-navy-mid:      #0F1F3D;
+  --color-navy-deep:     #0A0F1E;
+  --color-charcoal:      #2C3E50;
+  --color-black:         #0D0D0D;
+  --color-gold:          #C9A84C;
+  --color-gold-light:    #E2C470;
+  --color-gold-dim:      #8B6E2A;
+  --color-gold-subtle:   rgba(201, 168, 76, 0.12);
+  --color-white:         #FFFFFF;
+  --color-off-white:     #F5F3EE;
+  --color-gray-100:      #E8E4DC;
+  --color-gray-400:      #9A968E;
+  --color-gray-600:      #5C5750;
+
+  /* ── Gradients ── */
+  --gradient-navy:    linear-gradient(160deg, #0A1628 0%, #0D1F3C 50%, #0A0F1E 100%);
+  --gradient-gold:    linear-gradient(135deg, #8B6E2A 0%, #C9A84C 40%, #E2C470 60%, #C9A84C 100%);
+  --gradient-card:    linear-gradient(180deg, #0F1F3D 0%, #0A1628 100%);
+  --gradient-overlay: linear-gradient(to bottom, rgba(10,22,40,0.25) 0%, rgba(10,22,40,0.88) 100%);
+  --gradient-hero:    linear-gradient(160deg, rgba(10,22,40,0.96) 0%, rgba(13,31,60,0.88) 50%, rgba(10,15,30,0.96) 100%);
+
+  /* ── Typography ── */
+  --font-display:  'Cormorant Garamond', Georgia, serif;
+  --font-heading:  'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --font-body:     'Inter', 'Helvetica Neue', Arial, sans-serif;
+
+  /* ── Type Scale ── */
+  --text-xs:   0.75rem;
+  --text-sm:   0.875rem;
+  --text-base: 1rem;
+  --text-md:   1.125rem;
+  --text-lg:   1.25rem;
+  --text-xl:   1.5rem;
+  --text-2xl:  2rem;
+  --text-3xl:  2.75rem;
+  --text-4xl:  3.75rem;
+  --text-5xl:  5rem;
+
+  /* ── Spacing ── */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ── Layout ── */
+  --container-max:  1280px;
+  --gutter:         clamp(1.5rem, 5vw, 4rem);
+
+  /* ── Borders ── */
+  --radius-sm:          2px;
+  --radius-md:          4px;
+  --radius-lg:          8px;
+  --border-gold:        1px solid var(--color-gold-dim);
+  --border-gold-bright: 1px solid var(--color-gold);
+
+  /* ── Shadows ── */
+  --shadow-card: 0 4px 32px rgba(0,0,0,0.5), 0 1px 4px rgba(0,0,0,0.3);
+  --shadow-glow: 0 8px 48px rgba(201,168,76,0.22);
+  --shadow-nav:  0 2px 24px rgba(0,0,0,0.65);
+
+  /* ── Transitions ── */
+  --ease-smooth:    cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --duration-fast:  200ms;
+  --duration-mid:   350ms;
+  --duration-slow:  600ms;
+
+  /* ── Subsidiary Accent Colors ── */
+  --color-titan:   #8B7355;
+  --color-visa:    #2E5B8A;
+  --color-capital: #1A6B3A;
+  --color-lumera:  #8B3A6B;
+  --color-royal:   #8B2020;
+}
